@@ -1,0 +1,12 @@
+Time Complexity is the rate of change in the time to the input
+
+--it will be denoted through Big-oh(O(N))-Worst case,
+Thetha - Average case,Omega - Best case
+
+--Things to remember for Time Complexity Calculation
+-Check worst case
+--ignore constants
+-ignore lower bounds
+
+pace Complexity measures the total memory required by an algorithm to execute based on the input size.
+Auxiliary space+input space
