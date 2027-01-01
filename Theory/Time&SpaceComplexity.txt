@@ -9,4 +9,4 @@ Thetha - Average case,Omega - Best case
 -ignore lower bounds
 
 pace Complexity measures the total memory required by an algorithm to execute based on the input size.
-Auxiliary space+input     space 
+Auxiliary space+input space is space complexity
